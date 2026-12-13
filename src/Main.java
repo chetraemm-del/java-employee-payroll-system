@@ -1,0 +1,14 @@
+public class Main {
+    public static void main(String[] args) {
+        PayrollSystem payroll = new PayrollSystem();
+
+        payroll.addEmployee(new FullTimeEmployee("Alice Johnson", 101, 4500.00));
+        payroll.addEmployee(new FullTimeEmployee("Bob Smith", 102, 5200.00));
+        payroll.addEmployee(new PartTimeEmployee("Charlie Brown", 103, 80, 22.50));
+        payroll.addEmployee(new PartTimeEmployee("Diana Prince", 104, 100, 25.00));
+        payroll.addEmployee(new FullTimeEmployee("Ethan Hunt", 105, 6000.00));
+
+        PayrollMenu menu = new PayrollMenu(payroll);
+        menu.start();
+    }
+}
