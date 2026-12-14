@@ -1,4 +1,5 @@
 package Interface;
 
-public class Reportable {
+public interface Reportable {
+    void generateReport();
 }
