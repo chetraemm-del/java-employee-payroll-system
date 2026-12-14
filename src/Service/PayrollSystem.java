@@ -15,7 +15,7 @@ public class PayrollSystem {
 
         for(Employee employee : employees) {
             if(employee.getId() == id) {
-                employee = employeeToRemove;
+                employeeToRemove = employee;
                 break;
             }
         }
@@ -23,7 +23,7 @@ public class PayrollSystem {
         if(employeeToRemove != null) {
             employees.remove(employeeToRemove);
         } else {
-            System.out.println();
+            System.out.println("Employee not found!");
         }
     }
     public void displayEmployees(){
