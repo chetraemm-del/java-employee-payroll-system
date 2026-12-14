@@ -12,14 +12,7 @@ public class Main {
         payroll.addEmployee(new PartTimeEmployee("Charlie Brown", 103, 80, 22.50));
         payroll.addEmployee(new PartTimeEmployee("Diana Prince", 104, 100, 25.00));
         payroll.addEmployee(new FullTimeEmployee("Ethan Hunt", 105, 6000.00));
-        Payable[] payments = {
-                new FullTimeEmployee("Alice Johnson", 101, 4500.00),
-                new PartTimeEmployee("Charlie Brown", 103, 80, 22.50)
-        };
 
-        for (Payable payment : payments) {
-            payment.processPayment();
-        }
         PayrollMenu menu = new PayrollMenu(payroll);
         menu.start();
     }

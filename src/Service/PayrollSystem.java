@@ -60,7 +60,13 @@ public class PayrollSystem implements Reportable {
         for (Employee employee : employees) {
             System.out.println(employee);
         }
-
+        System.out.println("-------------------------");
+        System.out.println("Total Employees :" + employees.size());
+        double totalPayroll = 0;
+        for (Employee employee : employees) {
+            totalPayroll = totalPayroll + employee.calculateSalary();
+        }
+        System.out.println("Total Payroll: " + totalPayroll);
         System.out.println("==========================");
     }
 }

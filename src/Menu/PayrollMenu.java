@@ -26,11 +26,13 @@ public class PayrollMenu {
                 case 2 -> addPartTimeEmployee();
                 case 3 -> removeEmployeeById();
                 case 4 -> displayAllEmployees();
-                case 5 -> System.out.println("Exiting Payroll System.");
-                default -> System.out.println("Invalid option. Choose between 1 and 5.");
+                case 5 -> payroll.processAllPayments();
+                case 6 -> payroll.generateReport();
+                case 7 -> System.out.println("Exiting Payroll System.");
+                default -> System.out.println("Invalid option. Choose between 1 and 7.");
             }
             System.out.println();
-        } while (choice != 5);
+        } while (choice != 7);
 
         scanner.close();
     }
@@ -41,7 +43,9 @@ public class PayrollMenu {
         System.out.println("2. Add Part-Time Employee");
         System.out.println("3. Remove Employee by ID");
         System.out.println("4. Display All Employees");
-        System.out.println("5. Exit");
+        System.out.println("5. Process All Payments");
+        System.out.println("6. Generate Payroll Report");
+        System.out.println("7. Exit");
     }
 
     private void addFullTimeEmployee() {
