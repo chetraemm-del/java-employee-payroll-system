@@ -18,6 +18,6 @@ public abstract class Employee {
 
     @Override
     public String toString(){
-        return "Employee ( Name: " + name + ", Id: " + id + ", Salar: " + calculateSalary() + ")";
+        return "Employee ( Name: " + name + ", Id: " + id + ", Salary: " + calculateSalary() + ")";
     }
 }
