@@ -1,3 +1,9 @@
+package Menu;
+
+import Model.FullTimeEmployee;
+import Model.PartTimeEmployee;
+import Service.PayrollSystem;
+
 import java.util.Scanner;
 
 public class PayrollMenu {

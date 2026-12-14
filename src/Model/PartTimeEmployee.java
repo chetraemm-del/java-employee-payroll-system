@@ -1,4 +1,8 @@
-class PartTimeEmployee extends Employee {
+package Model;
+
+import Interface.Payable;
+
+public class PartTimeEmployee extends Employee implements Payable {
     private int hoursWorked;
     private double hourlyRate;
 
@@ -11,5 +15,10 @@ class PartTimeEmployee extends Employee {
     @Override
     public double calculateSalary(){
         return hourlyRate * hoursWorked;
+    }
+
+    @Override
+    public void processPayment() {
+        System.out.println("Processing payment for " + getName());
     }
 }
