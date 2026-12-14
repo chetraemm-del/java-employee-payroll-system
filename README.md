@@ -1,50 +1,64 @@
-# Java OOP Practice: Payroll System
+# Payroll System
 
-A simple Java console-based project built to practice **Object-Oriented Programming (OOP)** concepts, including abstract classes, inheritance, encapsulation, and polymorphism.
+A Java console-based Payroll Management System that allows users to manage employees, calculate salaries, process payments, and generate payroll reports.
 
 ## Features
 
-- Add new employees.
-- Remove employees by ID.
-- Display all employees.
-- Calculate salaries based on employee types.
-- Interactive console menu.
+- Add Full-Time Employees
+- Add Part-Time Employees
+- Remove Employees by ID
+- Display All Employees
+- Calculate Employee Salaries
+- Process Employee Payments
+- Generate Payroll Reports
+- Calculate Total Payroll and Employee Count
 
-## OOP Concepts Used
+## OOP Concepts
 
-- **Abstract Class (`Employee`):** Defines common employee attributes (`name`, `id`) and an abstract `calculateSalary()` method.
-- **Inheritance:** `FullTimeEmployee` and `PartTimeEmployee` extend the `Employee` class.
-- **Polymorphism:** Different employee types implement their own salary calculation logic and are managed through a single `ArrayList<Employee>`.
-- **Encapsulation:** Private fields are accessed through getter methods such as `getName()` and `getId()`.
-- **Method Overriding:** Subclasses provide their own implementations of `calculateSalary()`.
-- **Separation of Concerns:** The project is organized into separate classes to keep employee models, payroll management, menu interactions, and application execution independent.
+This project demonstrates fundamental Object-Oriented Programming concepts in Java:
+
+- **Encapsulation** – Protecting employee data using private fields and getters.
+- **Inheritance** – Creating Full-Time and Part-Time employees from an abstract Employee class.
+- **Abstraction** – Defining common employee behavior through an abstract class.
+- **Polymorphism** – Managing different employee types through a common Employee reference.
+- **Interfaces** – Using Payable and Reportable to define payment and reporting responsibilities.
+- **Method Overriding** – Implementing specific salary calculations for each employee type.
 
 ## Project Structure
 
 ```text
 PayrollSystem/
-├── Employee.java
-├── FullTimeEmployee.java
-├── PartTimeEmployee.java
-├── PayrollSystem.java
-├── PayrollMenu.java
+├── Model/
+│   ├── Employee.java
+│   ├── FullTimeEmployee.java
+│   └── PartTimeEmployee.java
+├── Interface/
+│   ├── Payable.java
+│   └── Reportable.java
+├── Service/
+│   └── PayrollSystem.java
+├── Menu/
+│   └── PayrollMenu.java
 └── Main.java
 ```
 
+## Technologies Used
+
+- Java
+- Object-Oriented Programming (OOP)
+- Java Collections Framework
+- Scanner
+
 ## How to Run
 
-Make sure Java JDK is installed.
+1. Clone this repository:
 
-```bash
-javac *.java
-java Main
-```
+2. Open the project in your Java IDE.
 
-## Learning Outcomes
+3. Run `Main.java`.
 
-- Practiced designing classes and objects in Java.
-- Understood abstract classes and abstract methods.
-- Applied inheritance and method overriding.
-- Practiced runtime polymorphism.
-- Managed objects using `ArrayList`.
-- Improved problem solving and code organization skills.
+4. Follow the console menu to manage employees and payroll operations.
+
+## Project Reflection
+
+I created this project to strengthen my understanding of Java and Object-Oriented Programming. Through this project, I practiced working with abstract classes, inheritance, interfaces, polymorphism, and Java collections while building a simple payroll management system.
